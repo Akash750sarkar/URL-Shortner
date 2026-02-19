@@ -1,7 +1,15 @@
 {
   "name": "url-shortner",
   "version": "1.0.0",
-  "description": "",
+  "description": "this is a full stack web dev project based of URL shorting approach",
+  "homepage": "https://github.com/Akash750sarkar/URL-Shortner#readme",
+  "bugs": {
+    "url": "https://github.com/Akash750sarkar/URL-Shortner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akash750sarkar/URL-Shortner.git"
+  },
   "license": "ISC",
   "author": "Akash",
   "type": "commonjs",
